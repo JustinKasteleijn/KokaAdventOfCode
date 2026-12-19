@@ -1,0 +1,12 @@
+# Koka compiler/build output
+.koka/
+*.core
+
+# Advent of Code inputs
+inputs/
+
+# Editor
+.zed/
+
+# macOS
+.DS_Store
